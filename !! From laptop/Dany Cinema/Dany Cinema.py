@@ -9,7 +9,7 @@ from datetime import datetime
 api_id = 25207645
 api_hash = '0a1e4359661414bd09455120935ebecd'
 source_group = '-1003196759934'  # Use @username or group ID
-destination_groups = ['@kaheuxbzmvbuqawjsdhlohadsf']
+destination_groups = ['@kaheuxbzmvbuqawjsdhlohads']
 
 # Added channel variable
 channel = "𝐃𝐚𝐧𝐲 𝐂𝐢𝐧𝐞𝐦𝐚"
