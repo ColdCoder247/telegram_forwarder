@@ -16,7 +16,7 @@ string_session = os.getenv("TG_STRING_SESSION")
 source_group = '-1003999892567'
 destination_groups = ['@JK_HDSGIJ_HPUHSA_mfdgsdgjkhiuah']
 
-channel = "𝐑𝐉 𝐌𝐨𝐯𝐢𝐞 & 𝐒𝐞𝐫𝐢𝐞𝐬 𝐒𝐭𝐮𝐝𝐢𝐨™ 🇮🇳"
+channel = "BOB 𝐂𝐨𝐦𝐛𝐢𝐧𝐚𝐭𝐢𝐨𝐧"
 
 min_delay = 8
 max_delay = 15
