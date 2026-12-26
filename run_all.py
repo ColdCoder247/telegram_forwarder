@@ -40,6 +40,7 @@ scripts = [
     "!! From laptop/MOVIE JUNCTION DISCUSSION/MOVIE JUNCTION DISCUSSION.py",
     "!! From laptop/Qiro Mux/Qiro Mux.py",
     "!! From laptop/NAVOX Movies/NAVOX Movies.py",
+    "!! From laptop/Deep Cinema PPK & KØÇ/Deep Cinema PPK & KØÇ.py",
     "With All/Lossless Community ❤️🔥/Lossless Community ❤️🔥.py",
     "With All/Quality Content ❤️/Quality Content ❤️.py",
 ]
