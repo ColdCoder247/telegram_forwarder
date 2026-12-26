@@ -38,6 +38,7 @@ scripts = [
     "!! From laptop/𝙿𝚒𝚁𝙰𝙲𝚈 𝚁𝚊𝙲𝚔𝚎𝚃 V6/piracy.py",
     "!! From laptop/BOB 𝐂𝐨𝐦𝐛𝐢𝐧𝐚𝐭𝐢𝐨𝐧 ™ 2.4 🇮🇳/BOB 𝐂𝐨𝐦𝐛𝐢𝐧𝐚𝐭𝐢𝐨𝐧.py",
     "!! From laptop/MOVIE JUNCTION DISCUSSION/MOVIE JUNCTION DISCUSSION.py",
+    "!! From laptop/Qiro Mux/Qiro Mux.py",
     "With All/Lossless Community ❤️🔥/Lossless Community ❤️🔥.py",
     "With All/Quality Content ❤️/Quality Content ❤️.py",
 ]
