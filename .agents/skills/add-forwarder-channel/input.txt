@@ -1,0 +1,10 @@
+# Fill in the 2 values below, save this file, then either:
+#   1) Copy-paste these 2 lines into chat, OR
+#   2) Run in terminal (from repo root):
+#      python .agents/skills/add-forwarder-channel/scripts/add_channel.py --input-file .agents/skills/add-forwarder-channel/input.txt --push
+#
+# Note: The Python file (<Folder name>.py) and channel = "<Folder name>"
+#       automatically use the same name as Folder name.
+
+Folder name: MOVIE JUNCTION DISCUSSION
+Source Group ID: -1003636574858
