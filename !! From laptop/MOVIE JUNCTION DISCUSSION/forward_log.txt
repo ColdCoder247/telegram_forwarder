@@ -4260,3 +4260,26 @@
 [2026-12-28 08:05:12.738847] Forwarded 89088
 [2026-12-28 08:05:22.098804] Forwarded 89089
 [2026-12-28 08:05:33.657556] Forwarded 89090
+[2026-12-28 08:10:46.684165] Forwarded 89091
+[2026-12-28 08:10:55.550998] Forwarded 89092
+[2026-12-28 08:11:07.372623] Forwarded 89093
+[2026-12-28 08:11:19.642519] Forwarded 89094
+[2026-12-28 08:11:34.742826] Forwarded 89095
+[2026-12-28 08:11:43.320315] Forwarded 89096
+[2026-12-28 08:11:54.921495] Forwarded 89098
+[2026-12-28 08:12:07.439617] Forwarded 89099
+[2026-12-28 08:12:21.836625] Forwarded 89101
+[2026-12-28 08:12:32.892398] Forwarded 89102
+[2026-12-28 08:12:45.471833] Forwarded 89103
+[2026-12-28 08:12:59.454566] Forwarded 89104
+[2026-12-28 08:13:10.552192] Forwarded 89107
+[2026-12-28 08:13:22.190138] Forwarded 89109
+[2026-12-28 08:13:33.652612] Error: You can't forward messages from a protected chat (caused by SendMediaRequest)
+[2026-12-28 08:13:42.277264] Error: You can't forward messages from a protected chat (caused by SendMediaRequest)
+[2026-12-28 08:13:52.723656] Error: You can't forward messages from a protected chat (caused by SendMediaRequest)
+[2026-12-28 08:14:03.061594] Error: You can't forward messages from a protected chat (caused by SendMediaRequest)
+[2026-12-28 08:14:16.670360] Error: You can't forward messages from a protected chat (caused by SendMediaRequest)
+[2026-12-28 08:14:31.440569] Error: You can't forward messages from a protected chat (caused by SendMediaRequest)
+[2026-12-28 08:14:43.462700] Error: You can't forward messages from a protected chat (caused by SendMediaRequest)
+[2026-12-28 08:14:51.838591] Error: You can't forward messages from a protected chat (caused by SendMediaRequest)
+[2026-12-28 08:15:01.946418] Forwarded 89119
